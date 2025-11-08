@@ -20,7 +20,7 @@ export default function Home() {
               <EegChart data={eegData} />
             </div>
             <div className="row-start-1 lg:row-start-auto">
-              <AnalysisPanel />
+              <AnalysisPanel patientId={patientData.id} />
             </div>
           </div>
         </main>
